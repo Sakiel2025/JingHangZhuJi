@@ -21,8 +21,8 @@
 
 ## 作品演示
 
-- [省赛演示视频（B 站）](https://www.bilibili.com/video/BV1sCQEB4E9i/) · 2026 年第十八届上海市大学生计算机应用能力大赛
-- [国赛演示视频（B 站）](https://www.bilibili.com/video/BV1WmGy6AE1P/) · 2026 年第十九届中国大学生计算机设计大赛
+- [省赛演示视频（B 站）](https://www.bilibili.com/video/BV1sCQEB4E9i/) · 2026 年第十八届上海市大学生计算机应用能力大赛 · 数字媒体设计
+- [国赛演示视频（B 站）](https://www.bilibili.com/video/BV1WmGy6AE1P/) · 2026 年第十九届中国大学生计算机设计大赛 · 数媒游戏与交互设计（游戏设计）
 
 ## 五关路线
 
